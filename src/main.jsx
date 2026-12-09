@@ -49,7 +49,7 @@ function App() {
   return <div className="min-h-screen text-slate-800">
     <header className="border-b border-[#e3e9e4] bg-white/90">
       <div className="mx-auto flex h-20 max-w-[1200px] items-center justify-between px-5 sm:px-10">
-        <a href="./" className="flex items-center gap-3 no-underline text-inherit" aria-label="Three Wa Generator beranda"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#27684c] text-white"><MessageSquare size={22} strokeWidth={1.8}/></span><span className="brand text-[18px] font-semibold tracking-tight sm:text-[21px]">Three Wa Generator</span></a>
+        <a href="./" className="flex items-center gap-3 no-underline text-inherit" aria-label="Tri Wa Generator beranda"><span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#27684c] text-white"><MessageSquare size={22} strokeWidth={1.8}/></span><span className="brand text-[18px] font-semibold tracking-tight sm:text-[21px]">Tri Wa Generator</span></a>
         <span className="hidden items-center gap-2 rounded-full bg-[#f0f6f1] px-3 py-1.5 text-xs font-medium text-[#55725e] sm:flex"><span className="h-1.5 w-1.5 rounded-full bg-[#5a9b6f]"/> Ruang kecil untuk pesanmu</span>
       </div>
     </header>
@@ -82,7 +82,7 @@ function App() {
         <button onClick={download} disabled={Boolean(error) || exporting} className="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-xl bg-[#28664a] px-6 text-sm font-medium text-white shadow-[0_3px_5px_#28664a15] transition hover:bg-[#1d533a] active:translate-y-px disabled:cursor-not-allowed disabled:opacity-45">{exporting ? <LoaderCircle size={17} className="animate-spin"/> : <ArrowDownToLine size={17}/>} {exporting ? 'Menyiapkan gambar…' : 'Unduh gambar PNG'}</button>
       </div>
       <div role="status" aria-live="polite" className="mt-3 min-h-5 text-right text-xs text-[#497255]">{status && <span className="inline-flex items-center gap-1.5"><Check size={13}/>{status}</span>}</div>
-      <footer className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#e1e7e2] pt-6 text-[11px] text-[#96a096]"><span>Dibuat sederhana. Untuk pesan yang siap dibagikan.</span><span className="flex items-center gap-1.5">Three Wa Generator <ArrowUpRight size={12}/></span></footer>
+      <footer className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#e1e7e2] pt-6 text-[11px] text-[#96a096]"><span>Dibuat sederhana. Untuk pesan yang siap dibagikan.</span><span className="flex items-center gap-1.5">Tri Wa Generator <ArrowUpRight size={12}/></span></footer>
     </main>
   </div>;
 }
