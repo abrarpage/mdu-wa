@@ -15,7 +15,7 @@ function MessageImage({ numbers, username, quota, imageRef }) {
       <div>3. USSD *888*8#</div>
       <div>4. Triya (Asisten Virtual Tri Indonesia)</div>
       <div>Sapa Triya di whatsapp 08999800123 atau channel lainnya, dan ketik “akun” untuk mengakses informasi nomor Tri. Semoga infonya membantu. Yuk, bantu isi survei kepuasan pelanggan melalui link <strong>bit.ly/3IDSocmedSurvey</strong> ini ya 😊.</div>
-      <div className="survey">Survey</div>
+      <div className="survey">Survei</div>
     </div>
     <div className="tri-avatar" aria-hidden="true">
       <img className="tri-logo h-full w-full object-cover" src={triProfile} alt="" />

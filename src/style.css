@@ -12,7 +12,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #8bb79a; outline-offs
 .message-image { position: relative; box-sizing: border-box; width: 251px; min-height: 277px; padding: 6px 10px 13px 32px; background: #0b0e12; color: #e9e9eb; font-family: Arial, sans-serif; font-size: 9.8px; line-height: 14px; letter-spacing: .02px; text-align: left; overflow: hidden; }
 .message-bubble { position: relative; padding: 6px 8px 0; background: #25282e; border-radius: 15px 15px 15px 3px; overflow-wrap: anywhere; }
 .message-bubble strong { font-weight: 700; }
-.survey { color: #a7a8ad; padding: 8px 0 5px; font-size: 10px; line-height: 14px; }
+.survey { color: #a7a8ad; padding: 8px 0 5px; font-size: 8px; line-height: 12px; }
 .tri-avatar { position: absolute; bottom: 13px; left: 7px; display: flex; align-items: center; justify-content: center; width: 19px; height: 19px; border-radius: 50%; background: #ed1c24; overflow: hidden; }
 .tri-logo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 @media (max-width: 480px) { .preview-frame { zoom: 1.05; } }
